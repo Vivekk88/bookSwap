@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base style for the whole app */
+body {
+  @apply bg-primary text-accent;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
